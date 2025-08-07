@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- WebView for Jitsi -->
+    <WebView
+        android:id="@+id/jitsiWebView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Flashlight toggle -->
+    <ImageView
+        android:id="@+id/flashlightIcon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:src="@drawable/flashlight_on_24_svg"
+        android:tint="#FFFFFF"
+        android:contentDescription="Flashlight" />
+</FrameLayout>
